@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <script>
+        var marks = prompt("Enter your marks : ");
+        marks = Number(marks); 
+        document.write("You entered: " + marks + "<br>");
+
+        if (marks >= 90 && marks <= 100) {
+            alert("A grade!!!");
+        }
+        else if (marks >= 75 && marks < 90) {
+            alert("B grade!!!");
+        }
+        else if (marks >= 60 && marks < 75) {
+            alert("C grade!!!");
+        }
+        else if (marks < 60) {
+            alert("Fail !!!");
+        }
+        else {
+            alert("Invalid input! Please enter marks between 0 and 100.");
+        }
+    </script>
+    
+</body>
+</html>

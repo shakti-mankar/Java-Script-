@@ -1,0 +1,201 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #wrapper{
+            width: 300px;
+            background-color: white;
+            margin: auto;
+            padding: 20px;
+
+        }
+
+        #box{
+            width: 300px ;
+            height: 50px;
+            box-shadow: 3px 3px grey;
+            font-size: 30px;
+            margin: auto;
+            padding: 5px;
+
+
+        }
+
+        button{
+            width: 50px;
+            padding: 10px;
+            background-color: rgb(95, 95, 176);
+            color: white;
+            font-weight: bold;
+            font-size: 20px;
+            margin: 10px;
+        }
+
+    </style>
+
+    <script>
+
+        funtion myback() { 
+
+            let boxvalue = document.getElementById("box").value;
+            let myval = boxval.substring(0 , boxval.length-1);
+            document.getElementById("box").value=myval;
+        }
+    </script>
+</head>
+<body bgcolor="lightblue">
+
+    <div id="wrapper"> 
+
+        <input type="text " id="box"  >
+<br> 
+    <button id="bt1" onclick="document.getElementById('box').value+=getElementById("bt1")innerHTML">1</button>
+
+    <button id="bt2" onclick="document.getElementById('box').value+=getElementById("bt2")innerHTML">2</button>
+
+    <button id="bt3" onclick="document.getElementById('box').value+=getElementById("bt3")innerHTML">3</button>
+
+    <button id="bt4" onclick="document.getElementById('box').value+=getElementById("bt4")innerHTML">4</button>
+
+    <button id="bt5" onclick="document.getElementById('box').value+=getElementById("bt5")innerHTML">5</button>
+
+    <button id="bt6" onclick="document.getElementById('box').value+=getElementById("bt6")innerHTML">6</button>
+
+    <button id="bt7" onclick="document.getElementById('box').value+=getElementById("bt7")innerHTML">7</button>
+
+    <button id="bt8" onclick="document.getElementById('box').value+=getElementById("bt8")innerHTML">8</button>
+
+    <button id="bt9" onclick="document.getElementById('box').value+=getElementById("bt9")innerHTML">9</button>
+
+    <button id="bt0" onclick="document.getElementById('box').value+=getElementById("bt0")innerHTML">0</button>
+
+    <button id="btplus" onclick="document.getElementById('box').value+=document.getElementById('btplus').innerHTML"> + </button>
+
+    
+    <button id="btplus" onclick="document.getElementById('box').value+=document.getElementById('btplus').innerHTML"> + </button>
+
+    
+    <button id="btminus" onclick="document.getElementById('box').value+=document.getElementById('btminus').innerHTML"> - </button>
+
+    
+    <button id="btdivide" onclick="document.getElementById('box').value+=document.getElementById('btdivide').innerHTML"> / </button>
+
+    
+    <button id="btmulti" onclick="document.getElementById('box').value+=document.getElementById('btmulti').innerHTML"> * </button>
+    
+    <button id="btequal" onclick="document.getElementById('box').value+=document.getElementById('btequal').innerHTML"> = </button>
+
+
+    </div>
+
+
+
+
+
+
+
+    
+</body>
+</html> -->
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Simple Calculator</title>
+    <style>
+        #wrapper {
+            width: 320px;
+            background-color: white;
+            margin: auto;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        #box {
+            width: 280px;
+            height: 50px;
+            box-shadow: 3px 3px grey;
+            font-size: 30px;
+            margin: auto;
+            padding: 5px;
+            display: block;
+        }
+
+        button {
+            width: 60px;
+            padding: 10px;
+            background-color: rgb(95, 95, 176);
+            color: white;
+            font-weight: bold;
+            font-size: 20px;
+            margin: 5px;
+            border: none;
+            border-radius: 5px;
+        }
+
+    </style>
+
+    <script>
+        function addToBox(value) {
+            document.getElementById("box").value += value;
+        }
+
+        function calculate() {
+            try {
+                document.getElementById("box").value = eval(document.getElementById("box").value);
+            } catch (e) {
+                document.getElementById("box").value = "Error";
+            }
+        }
+
+        function clearBox() {
+            document.getElementById("box").value = "";
+        }
+
+        function myBack() {
+            let boxval = document.getElementById("box").value;
+            document.getElementById("box").value = boxval.slice(0, -1);
+        }
+    </script>
+</head>
+<body bgcolor="lightblue">
+
+    <div id="wrapper">
+        <input type="text" id="box" readonly>
+
+        <br>
+        <button onclick="addToBox('1')">1</button>
+        <button onclick="addToBox('2')">2</button>
+        <button onclick="addToBox('3')">3</button>
+        <button onclick="addToBox('+')">+</button>
+
+        <br>
+        <button onclick="addToBox('4')">4</button>
+        <button onclick="addToBox('5')">5</button>
+        <button onclick="addToBox('6')">6</button>
+        <button onclick="addToBox('-')">-</button>
+
+        <br>
+        <button onclick="addToBox('7')">7</button>
+        <button onclick="addToBox('8')">8</button>
+        <button onclick="addToBox('9')">9</button>
+        <button onclick="addToBox('*')">*</button>
+
+        <br>
+        <button onclick="addToBox('0')">0</button>
+        <button onclick="addToBox('.')">.</button>
+        <button onclick="addToBox('/')">/</button>
+        <button onclick="calculate()">=</button>
+
+        <br>
+        <button onclick="clearBox()">C</button>
+        <button onclick="myBack()">←</button>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<!-- Calling function  -->
+    <!-- <script>
+
+function display () {
+    alert ("Wellcome to my function")
+}
+
+    </script> -->
+
+
+
+    <!-- parameter -->
+<!-- <script>
+
+function myname (fnm,snm) {
+    alert ('Wellcome $(fnm) $(snm)')
+} 
+
+    </script> -->
+
+<!-- Adding by function -->
+    <!-- <script>
+
+        function mysum(a,b){
+
+          let ans= a+b;
+          document.getElementById("demo").innerHTML=ans;
+        }
+
+
+    </script>
+
+    <h1 id="demo"> Wellcome!</h1>
+
+    <button onclick="mysum (5 , 6)"> Click here </button> -->
+
+<!-- getelementbyid cube  -->
+     <!-- <script>
+
+        function display(a,b){
+
+            function mycube(n){
+                return n*n*n;
+
+            }
+
+            document.getElementById("demo").innerHTML="My Cube :" +mycube(5);
+
+        }
+
+
+    </script>
+
+    <h1 id="demo"> Wellcome!</h1>
+
+    <button onclick="display ()"> Click here </button> -->
+
+    <!-- Arrow function -->
+
+    <!-- traditional method -->
+    <!-- <script>
+
+        function display() {
+
+            const myname=function() {
+
+            return "Hi , this is Shakti from Bhopal";
+            }
+            document.getElementById("demo").innerHTML=myname();
+        } 
+        
+
+
+
+
+
+    </script>
+     
+    <h1 id="demo"> Wellcome to javascript! </h1>
+
+    <button onclick="display"> Click here</button> -->
+
+
+    <!-- Arrow function -->
+    <!-- <script>
+
+        function display() {
+
+            const myname=()=> {
+
+            return "Hi , this is Shakti from Bhopal";
+            }
+            document.getElementById("demo").innerHTML=myname();
+        } 
+        
+    </script> -->
+
+   
+    <!-- You can remove curly braces and return keyword also -->
+       <!-- <script>
+
+        function display() {
+
+            const myname=()=>"Hi , this is Shakti from Bhopal";
+            
+            document.getElementById("demo").innerHTML=myname();
+        } 
+        
+    </script> -->
+
+    <script>
+
+        function display() {
+
+            const myname=(fnm , snm )=>"Hi , this is" "+fnm +"  "+snm +";
+            
+            document.getElementById("demo").innerHTML=myname("Shakti" , "Mankar");
+        } 
+        
+    </script>
+     
+    <h1 id="demo"> Wellcome to javascript! </h1>
+
+    <button onclick="display()"> Click here</button>
+
+    
+    
+</body>
+</html>

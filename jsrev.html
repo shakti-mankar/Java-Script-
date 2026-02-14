@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <!-- <script>
+
+        function mycollege(){
+
+            console.log("My college is RGc");
+
+        }
+
+        function Display(callback){
+
+            callback();
+
+        }
+
+        function myname() {
+
+            console.log("my name is shakti Mankar");
+        }
+
+        Display(mycollege);
+        display(myname);
+    </script> -->
+
+<!-- 
+    passing argument to a callback function -->
+    <!-- <script>
+
+        var college = prompt ("Enter college name:")
+
+        function mycollege(nm){
+
+            console.log("my college name is :" +nm );
+
+        }
+
+        function Display(myfun){
+            let collnm= "LNCT";
+            myfun(collnm);
+        }
+
+        Display(mycollege);
+
+
+    </script> -->
+
+
+    <!-- <script> // function without name 
+
+        function Display(myfun){
+
+            myfun();
+
+        }
+
+        Display(function(){
+
+            console.log("This is veryy impressive");
+        });
+
+
+    </script> -->
+
+    <!-- <script>
+
+        function Display(myfun) {
+
+            let nm = "Arsan";
+            myfun(nm);
+
+        }
+
+        Display (function(mynm){
+
+            console.log("Hello my name is " +mynm);
+        })
+
+
+    </script> -->
+
+    <!-- <script> // arrow function
+
+    function Display(callback) {
+
+        callback();
+        
+    }
+
+    Display (()=>{
+
+        console.log("This is my callback function ");
+    })
+
+    </script> -->
+
+    <!-- <script>
+
+        function Display(callback){
+
+            callback("Arsan");
+        }
+
+        Display ((nm)=>{
+
+            console.log("My name is :" +nm)
+        })
+
+
+    </script> -->
+
+    <!-- <script> // synchronous function
+
+        function show(){
+
+            console.log("This is show function")
+        }
+
+        function cybrom(callback) {
+
+            callback();
+
+        }
+
+        cybrom(show);
+
+        console.log("End");
+ 
+
+    </script> -->
+
+    <script> // asynchronous
+
+    console.log("Start");
+
+    setTimeout (()=>{
+
+        console.log("this is middle fucntion:")
+    }, 5000);
+
+    console.log("End");
+
+
+    </script>
+    
+</body>
+</html>

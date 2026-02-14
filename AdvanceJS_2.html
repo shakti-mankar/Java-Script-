@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+</head>
+<body>
+
+    <!-- setinterval method -->
+    <!-- <script>
+
+function myfun (){
+    document.getElementById("demo").innerHTML+="Happy birthday!!";
+}
+
+function display() {
+    setInterval(myfun,1000);
+}
+
+    </script>
+
+    <h1 id="demo"> Happy birthday!!</h1>
+
+    <button onclick=""display()> Click Here!!</button> -->
+
+
+    <!-- to stop set interval method -->
+     <!-- <script>
+
+function myData (){
+    document.getElementById("demo").innerHTML+="Wellcome !!";
+}
+
+function myStart() {
+   myInt= setInterval(myData , 100);
+}
+
+function myStop() {
+    clearInterval (myInt);
+
+
+
+}
+
+    </script>
+
+    <h1 id="demo" class="myData()"> Wellcome !!</h1>
+
+    <button onclick=""myStart()> Start!!</button>
+     <button onclick=""myStop()> Stop!!</button>
+ -->
+
+
+ <!-- set time  -->
+  
+ <!-- <script>
+
+let obj;
+    function myData(){
+        document.getElementById("demo").innerHTML+="Happy Birthday!!!";
+        
+    }
+
+    function myStart(){
+        myobj = setTimeout (myData , 5000);
+    }
+
+    function myStop() {
+        clearTimeout(myobj);
+    }
+ </script>
+
+
+ <button onclick="myStart()"> Click Here! </button>
+ <button onclick="myStop()"> stop! </button>
+
+ <br>
+
+ <span id="demo" ></span> -->
+
+ <!-- counter -->
+
+ <!-- <script>
+
+    function mycount() {
+        let myval= document.getElementById("demo").innerHTML;
+        myval++;
+        document.getElementById("demo").innerHTML=myval;
+
+    }
+
+    
+
+
+
+ </script>
+
+  <button onclick="myStart()"> Click Here! </button>
+  <h1 id="demo"> 0 </h1>
+ <button onclick="myStop()"> stop! </button> -->
+<!-- 
+ <script> 
+
+const name = ["atharva" , "mahi" , "ashwin" , "anikesh"];
+
+    const ans = name.map(function(key)
+    {
+
+    return  "<li>" +key + "</li>"
+    })
+
+    console.log(ans);
+
+    document.write("<ol>" + ans+ "</ol>")
+
+
+ </script> -->
+
+ <!-- <script>
+
+const age = [1,45,23,7,8,9,2,32,12,22];
+const ans= age.map((key)=>{
+    return key*2;
+})
+
+console.log(ans);
+document.write(ans);
+
+
+ </script> -->
+
+ <!-- <script>
+
+function display() {
+
+    const student={
+
+        "rollno":121,
+        "name":"rahul",
+        "city":"bhopal",
+        "fees":34567
+    }
+
+    console.log(student["rollno"]);
+    console.log(student.name);
+}
+
+ </script>
+
+ <button onclick="display()"> Click Here </button> -->
+
+<!-- 
+ <script>
+
+    function display(){
+
+        const student={
+
+        "rollno":121,
+        "name":"rahul",
+        "city":"bhopal",
+        "fees":34567
+    },
+
+    const student={
+
+        "rollno":122,
+        "name":"raj",
+        "city":"bhopal",
+        "fees":33456
+    },
+
+    const student={
+
+        "rollno":123,
+        "name":"amit",
+        "city":"bhopal",
+        "fees":34567
+    },
+
+const student={
+
+        "rollno":124,
+        "name":"parul",
+        "city":"bhopal",
+        "fees":35434
+    },
+
+
+    const student={
+
+        "rollno":125,
+        "name":"prem",
+        "city":"bhopal",
+        "fees":32354
+    },
+
+    const ans=student.map((key)=>{
+
+        return <tr> ${key.rollno} </td>
+            <tr> ${key.name} </td>
+                <tr> ${key.class} </td>
+                    <tr> ${key.fees} </td>
+
+    })
+
+    document.getElementById("demo").innerHTML=<table>
+
+        <tr>
+            <th> rollno </th>
+            <th> name </th>
+            <th> class </th>
+            <th> fees </th>
+
+
+
+    }
+ </script>
+
+ <p id="demo"> </p>
+ <button onclick="display()"> Click Here </button> -->
+
+ <!-- <script>
+
+    function display() {
+        const num=[1 , 2 , 3, 4 , 5 ];
+
+        const ans= num.reduce((key , item)=>{
+
+            return key+item
+
+
+
+        },200 )
+
+        console.log (ans);
+        console.log (typeof(ans));
+    }
+ </script>
+
+ <button onclick="display()"> Click Here</button> -->
+
+ <script>
+
+    function display() {
+
+        const  num = [1,2,3,2,1,4];
+
+        const ans=num.reduce ((key , item)=>{
+
+            return key*item;
+
+        }  )
+
+        console.log (ans);
+        console.log (typeof(ans));
+    } 
+
+
+ </script>
+
+ <button onclick="display()"> CLick Here</button>
+
+    
+</body>
+</html>

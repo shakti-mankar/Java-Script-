@@ -1,0 +1,70 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head> -->
+
+<!-- <script>
+
+    async function display() {
+
+        let filenm="home.html";
+        // fetch().then((x)=>x.text()).then(y=>document.getElementById("demo").innerHTML=y);
+
+        let obj = await fetch(filenm);
+        let Data = await obj.text();
+
+        document.getElementById("demo").innerHTML=Data;
+
+
+    }
+</script> -->
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fetch and Display Table</title>
+    <script>
+        async function display() {
+            let url = "https://jsonplaceholder.typicode.com/posts/1/comments";
+            let obj = await fetch(url);
+            let Data = await obj.json();
+
+            let mytable = `
+                <table border="1" cellpadding="5" cellspacing="0">
+                    <tr> 
+                        <th>Post ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Body</th>
+                        <th>ID</th>
+                    </tr>`;
+
+            Data.map((key) => {
+                mytable += `
+                    <tr> 
+                        <td>${key.postId}</td>
+                        <td>${key.name}</td>
+                        <td>${key.email}</td>
+                        <td>${key.body}</td>
+                        <td>${key.id}</td>
+                    </tr>`;
+            });
+
+            mytable += `</table>`;
+
+            document.getElementById("demo").innerHTML = mytable;
+        }
+    </script>
+</head>
+<body>
+
+    <button onclick="display()">Click Here!</button>
+
+    <div id="demo"></div>
+    
+</body>
+</html>
